@@ -1,0 +1,149 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: gRPCs
+meta:
+  id: wrk_02c9d75d5ced467a90b43025b5a1afd4
+  created: 1784317031705
+  modified: 1784317031705
+  description: ""
+collection:
+  - name: Search
+    meta:
+      id: fld_aa1a1e79a691499aba5191f4e0ab7525
+      created: 1784317044769
+      modified: 1784317044769
+      sortKey: -1784317044769
+      description: ""
+    children:
+      - url: localhost:50052
+        name: Search
+        meta:
+          id: greq_6931708c038245e084dd6d0f854c3e25
+          created: 1784317051223
+          modified: 1784655032475
+          isPrivate: false
+          description: ""
+          sortKey: -1784317051224
+        body:
+          text: |-
+            {
+              "query": "leather"
+            }
+        protoFileId: pf_bfd990e8f4f948d4b1fbd5b6c62b5294
+        protoMethodName: /search.SearchService/ExecuteSearch
+        reflectionApi:
+          enabled: false
+          url: https://buf.build
+          apiKey: ""
+          module: buf.build/connectrpc/eliza
+  - name: Stores
+    meta:
+      id: fld_32a1e2c8db8f419a9cbc08679ec6fe46
+      created: 1784317592481
+      modified: 1784317592481
+      sortKey: -1784317592481
+      description: ""
+    children:
+      - url: "{{ _.storesgrpc }}"
+        name: Get Stores
+        meta:
+          id: greq_f8d9e2a9d99f445f8e57bc109bb45a84
+          created: 1784317595432
+          modified: 1784655133544
+          isPrivate: false
+          description: ""
+          sortKey: -1784317595432
+        body:
+          text: "{}"
+        protoFileId: pf_62f47467b76145a58f70d648a0505e8d
+        protoMethodName: /catalog.CatalogService/ListStores
+        reflectionApi:
+          enabled: false
+          url: https://buf.build
+          apiKey: ""
+          module: buf.build/connectrpc/eliza
+      - url: "{{ _.storesgrpc }}"
+        name: Get store by slug
+        meta:
+          id: greq_f97a054bd0694cf5af9b4788dbebae2f
+          created: 1784654882426
+          modified: 1784655144259
+          isPrivate: false
+          description: ""
+          sortKey: -1784317323328
+        body:
+          text: |-
+            {
+            	"slug" : "beirut-artisans-co"
+            }
+        protoFileId: pf_62f47467b76145a58f70d648a0505e8d
+        protoMethodName: /catalog.CatalogService/GetStoreBySlug
+        reflectionApi:
+          enabled: false
+          url: https://buf.build
+          apiKey: ""
+          module: buf.build/connectrpc/eliza
+  - name: Catgories
+    meta:
+      id: fld_0f510e3ad89148f4ab91fcfbd91f1b67
+      created: 1784655046606
+      modified: 1784655046606
+      sortKey: -1784655046606
+      description: ""
+  - name: Items
+    meta:
+      id: fld_cd95de76454441829be7fe304014d97c
+      created: 1784655052191
+      modified: 1784655052191
+      sortKey: -1784655052191
+      description: ""
+    children:
+      - url: "{{ _.storesgrpc }}"
+        name: Get Products
+        meta:
+          id: greq_48dd12b38d4c4728a37b58488a7f8947
+          created: 1784655057707
+          modified: 1784656834912
+          isPrivate: false
+          description: ""
+          sortKey: -1784655057707
+        body:
+          text: "{}"
+        protoFileId: pf_b21c6d68848448fa808c30ac3da29798
+        protoMethodName: /catalog.CatalogService/ListProducts
+        reflectionApi:
+          enabled: false
+          url: https://buf.build
+          apiKey: ""
+          module: buf.build/connectrpc/eliza
+      - url: "{{ _.storesgrpc }}"
+        name: New Request
+        meta:
+          id: greq_30ae7b4128904cd0b76dd54c0c8a643a
+          created: 1784656954205
+          modified: 1784656971034
+          isPrivate: false
+          description: ""
+          sortKey: -1784656954205
+        body:
+          text: "{}"
+        protoFileId: pf_be5d0d3567eb44218e35060b1187dd2d
+        protoMethodName: /catalog.CatalogService/ListProducts
+        reflectionApi:
+          enabled: false
+          url: https://buf.build
+          apiKey: ""
+          module: buf.build/connectrpc/eliza
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_d68d9e0a724f5e4ef387340bb8401f92350b02d5
+    created: 1784317031725
+    modified: 1784317031725
+environments:
+  name: Base Environment
+  meta:
+    id: env_d68d9e0a724f5e4ef387340bb8401f92350b02d5
+    created: 1784317031724
+    modified: 1784317031724
+    isPrivate: false

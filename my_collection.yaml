@@ -1,0 +1,81 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Apis
+meta:
+  id: wrk_eb1814227f41422ca4d01dc3b0c034e8
+  created: 1784235990723
+  modified: 1784235990723
+  description: ""
+collection:
+  - name: Stores
+    meta:
+      id: fld_9707a7e09a334d2a86996ef842163596
+      created: 1784236003478
+      modified: 1784236003478
+      sortKey: -1784236003478
+      description: ""
+    children:
+      - url: "{{ _.baseUrl }}/{{ _.version }}/stores"
+        name: Get Stores
+        meta:
+          id: req_293ad02667cc46d09dd203de6ac4454e
+          created: 1784236006253
+          modified: 1784236184974
+          isPrivate: false
+          description: ""
+          sortKey: -1784236006253
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Search
+    meta:
+      id: fld_00a942a36f034dea9d06601407b12567
+      created: 1784317757854
+      modified: 1784317757854
+      sortKey: -1784317757854
+      description: ""
+    children:
+      - url: "{{ _.baseUrl }}/{{ _.version }}/search"
+        name: Search
+        meta:
+          id: req_37923ed2be6948a3ae65c3fa877d4564
+          created: 1784317760964
+          modified: 1784653601626
+          isPrivate: false
+          description: ""
+          sortKey: -1784317760964
+        method: GET
+        parameters:
+          - name: q
+            value: ""
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_1b524a2a11b0b9d93662ea56f12573082179ddfe
+    created: 1784235990728
+    modified: 1784235990728
+environments:
+  name: Base Environment
+  meta:
+    id: env_1b524a2a11b0b9d93662ea56f12573082179ddfe
+    created: 1784235990727
+    modified: 1784236071519
+    isPrivate: false
+  data:
+    "": ""
